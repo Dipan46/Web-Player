@@ -1,16 +1,19 @@
 {
-  "name": "yt_clone",
-  "version": "1.0.0",
-  "description": "youtube like website",
-  "keywords": [
-    "js",
-    "backend"
-  ],
-  "license": "ISC",
-  "author": "Dipan46",
-  "type": "commonjs",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  }
+    "name": "yt_clone",
+    "version": "1.0.0",
+    "description": "youtube like website",
+    "keywords": [
+        "js",
+        "backend"
+    ],
+    "license": "ISC",
+    "author": "Dipan46",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "dev": "nodemon src/index.js"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.10"
+    }
 }
